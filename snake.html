@@ -1,0 +1,93 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#111827;
+      color:white;
+    }
+
+    .game-container{
+      text-align:center;
+    }
+
+    h1{
+      margin-bottom:15px;
+      color:#22c55e;
+    }
+
+    #score{
+      font-size:20px;
+      margin-bottom:10px;
+    }
+
+    canvas{
+      background:#1f2937;
+      border:4px solid #22c55e;
+      border-radius:10px;
+    }
+
+    .controls{
+      margin-top:15px;
+    }
+
+    button{
+      padding:10px 20px;
+      margin:5px;
+      border:none;
+      border-radius:8px;
+      background:#22c55e;
+      color:white;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      transform:scale(1.05);
+    }
+
+    p{
+      margin-top:10px;
+      color:#d1d5db;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="game-container">
+    <h1>Snake Game</h1>
+
+    <div id="score">Score: 0</div>
+
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+    <div class="controls">
+      <button onclick="startGame()">Start Game</button>
+      <button onclick="restartGame()">Restart</button>
+    </div>
+
+    <p>Use Arrow Keys to Move</p>
+  </div>
+
+  <script src="snake.js"></script>
+
+</body>
+</html>
